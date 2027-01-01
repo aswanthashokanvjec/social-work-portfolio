@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Social Work Portfolio</title>
+  <meta name="description" content="MSW student specializing in family social work practice – a portfolio showcasing education, field experience, and community impact." />
+  <meta property="og:title" content="Social Work Portfolio" />
+  <meta property="og:description" content="MSW student specializing in family social work practice." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#2E86AB" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-mode">
+
+  <!-- Page Loader -->
+  <div id="page-loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">SW<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-text fade-in">
+                <p class="hero-greeting">Portfolio</p>
+                <h1 class="hero-name"><span class="name-highlight">Social</span> Work</h1>
+        <p class="hero-title" id="typed-output"></p>
+        <p class="hero-tagline">"Empowering families, strengthening communities"</p>
+        <div class="hero-btns">
+                    <a href="#experience" class="btn btn-primary">Field experience</a>
+        </div>
+      </div>
+      <div class="hero-image fade-in-delay">
+        <div class="profile-ring">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Crect width='240' height='240' fill='%231b3657'/%3E%3Ccircle cx='120' cy='89' r='46' fill='%23a5cef5'/%3E%3Ccircle cx='120' cy='234' r='88' fill='%23a5cef5'/%3E%3C/svg%3E" alt="Social Work Portfolio – MSW Student" class="profile-img" />
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- Stats Bar -->
+  <div class="stats-bar">
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="6"><span>+</span>0</div>
+      <div class="stat-label">Field Placements</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="4">0</div>
+      <div class="stat-label">Languages</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="9"><span>+</span>0</div>
+      <div class="stat-label">Core Skills</div>
+    </div>
+    <div class="stat-item reveal">
+      <div class="stat-number" data-target="3">0</div>
+      <div class="stat-label">Achievements</div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Aspiring social work professional with a specialization in family social work practice, dedicated to improving family well-being through structured interventions, counseling support, and community engagement. Eager to contribute to impactful programs that address family and societal challenges while developing advanced professional competencies in social work.</p>
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <i class="fas fa-heart"></i>
+              <div>
+                <strong>Specialization</strong>
+                <span>Family Social Work</span>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <i class="fas fa-users"></i>
+              <div>
+                <strong>Focus Areas</strong>
+                <span>Counseling, Community Work, Family Welfare</span>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <i class="fas fa-globe"></i>
+              <div>
+                <strong>Languages</strong>
+                <span>Malayalam · English · Hindi · Tamil</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-languages reveal">
+          <h3>Languages</h3>
+          <div class="lang-grid">
+            <div class="lang-item"><span class="lang-name">Malayalam</span><span class="lang-skills">Read · Write · Speak</span></div>
+            <div class="lang-item"><span class="lang-name">English</span><span class="lang-skills">Read · Write · Speak</span></div>
+            <div class="lang-item"><span class="lang-name">Hindi</span><span class="lang-skills">Read · Write · Speak</span></div>
+            <div class="lang-item"><span class="lang-name">Tamil</span><span class="lang-skills">Speak</span></div>
+          </div>
+          <h3 style="margin-top:2rem;">Hobbies</h3>
+          <div class="hobbies-grid">
+            <div class="hobby-chip"><i class="fas fa-plane"></i> Travelling</div>
+            <div class="hobby-chip"><i class="fas fa-hands-helping"></i> Volunteering</div>
+            <div class="hobby-chip"><i class="fas fa-book-open"></i> Reading</div>
+            <div class="hobby-chip"><i class="fas fa-comment-dots"></i> Counseling</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Academic Journey</span>
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card">
+            <span class="timeline-badge current">Currently Pursuing</span>
+            <h3>Master of Social Work (MSW)</h3>
+            <p class="timeline-desc">Specialization in Family Social Work Practice</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-certificate"></i></div>
+          <div class="timeline-card">
+            <h3>Bachelor of Social Work (BSW)</h3>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-school"></i></div>
+          <div class="timeline-card">
+            <h3>Plus Two (Higher Secondary)</h3>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-book"></i></div>
+          <div class="timeline-card">
+            <h3>SSLC (Secondary School)</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Field Work & Experience Section -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Field Practice</span>
+        <h2>Field Work & Experience</h2>
+      </div>
+      <div class="exp-grid reveal-stagger">
+        <div class="exp-card reveal">
+          <div class="exp-icon edu"><i class="fas fa-child"></i></div>
+          <div class="exp-content">
+            <span class="exp-year">2023</span>
+<h3>Special education</h3>
+            <p class="exp-desc">Field placement at a special residential school, working with children with disabilities and learning challenges through structured social work interventions.</p>
+          </div>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon health"><i class="fas fa-hospital"></i></div>
+          <div class="exp-content">
+            <span class="exp-year">2023</span>
+            <h3>Hospital Settings – Medical Social Work</h3>
+            <p class="exp-desc">Engaged in medical social work at Primary Health Centres and Family Health Centres, providing psychosocial support and counseling to patients and families.</p>
+          </div>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon community"><i class="fas fa-landmark"></i></div>
+          <div class="exp-content">
+            <span class="exp-year">2022</span>
+            <h3>Panchayat & Administrative Structure</h3>
+            <p class="exp-desc">Studied and participated in local governance, rural development programs, and community-based administrative processes.</p>
+          </div>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon elder"><i class="fas fa-hands"></i></div>
+          <div class="exp-content">
+            <span class="exp-year">2025</span>
+<h3>Residential care</h3>
+            <p class="exp-desc">Provided social work services to elderly residents including emotional support, life review activities, and coordinating care with institutional staff.</p>
+          </div>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon gender"><i class="fas fa-venus"></i></div>
+          <div class="exp-content">
+            <span class="exp-year">2025</span>
+<h3>Community advocacy</h3>
+            <p class="exp-desc">Collaborated with a prominent women's collective advocating for rights and welfare, gaining exposure to gender justice and community organizing strategies.</p>
+          </div>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon protection"><i class="fas fa-shield-alt"></i></div>
+          <div class="exp-content">
+            <span class="exp-year">2026</span>
+            <h3>District Child Protection Unit</h3>
+            <p class="exp-desc">Internship with the Child Protection Unit, assisting in case management, child welfare assessments, and coordination with CHILDLINE and JJ Board.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Competencies</span>
+        <h2>Skills</h2>
+      </div>
+      <div class="skills-grid reveal-stagger">
+        <div class="skill-card reveal"><i class="fas fa-tasks"></i><span>Project Management</span></div>
+        <div class="skill-card reveal"><i class="fas fa-bullhorn"></i><span>Public Relations</span></div>
+        <div class="skill-card reveal"><i class="fas fa-users"></i><span>Teamwork</span></div>
+        <div class="skill-card reveal"><i class="fas fa-clock"></i><span>Time Management</span></div>
+        <div class="skill-card reveal"><i class="fas fa-star"></i><span>Leadership</span></div>
+        <div class="skill-card reveal"><i class="fas fa-comments"></i><span>Effective Communication</span></div>
+        <div class="skill-card reveal"><i class="fas fa-brain"></i><span>Critical Thinking</span></div>
+        <div class="skill-card reveal"><i class="fas fa-sync-alt"></i><span>Adaptability</span></div>
+        <div class="skill-card reveal"><i class="fas fa-file-alt"></i><span>Documentation</span></div>
+      </div>
+
+      <!-- Specialization Block -->
+      <div class="specialization-block reveal">
+        <div class="spec-icon"><i class="fas fa-home"></i></div>
+        <div class="spec-content">
+          <h3>Specialization: Family Social Work Practice</h3>
+          <p>Expertise in family systems theory, therapeutic intervention models, case management, psychosocial assessments, counseling techniques for family conflict resolution, child welfare, and community-based family support programs. Committed to a strengths-based, culturally sensitive approach to family empowerment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Milestones</span>
+        <h2>Volunteering & Achievements</h2>
+      </div>
+      <div class="achievements-grid reveal-stagger">
+        <div class="achievement-card reveal">
+          <div class="ach-icon"><i class="fas fa-hands-helping"></i></div>
+          <h3>NSS Participation</h3>
+          <p>Active National Service Scheme volunteer across Plus Two, Undergraduate (Degree), and Masters levels – contributing to community service and social development initiatives.</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="ach-icon trophy"><i class="fas fa-trophy"></i></div>
+          <h3>Performing arts</h3>
+<p>Participation in university performing arts.</p>
+        </div>
+        <div class="achievement-card reveal">
+          <div class="ach-icon cadet"><i class="fas fa-shield-alt"></i></div>
+          <h3>Student Police Cadet</h3>
+          <p>Enrolled as a Student Police Cadet, developing discipline, leadership, civic responsibility, and community engagement through structured training programs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo">Social Work Portfolio</span>
+        <p>MSW Student | Family Social Work Practitioner</p>
+      </div>
+      <p class="footer-copy">&copy; 2026 Social Work Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
